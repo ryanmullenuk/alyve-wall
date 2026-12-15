@@ -1,5 +1,7 @@
 # ALYVE WALL
 
+> **Picking this project up?** Read [`handover/README.md`](handover/README.md) first. Status: 1.0 live on the App Store for iPhone, iPad and Mac.
+
 SwiftUI iPhone app for making animated wallpapers. Export them as seamless-loop MP4s for iPhone and Mac, as Lock Screen Live Photos, or as stills.
 
 - **12 styles:** Gradient, Aurora, Lava Lamp, Bokeh, Starfield, Rain, Snow, Dots, Fireflies, Clouds, Petals, Ripples
