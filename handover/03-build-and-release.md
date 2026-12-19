@@ -98,7 +98,7 @@ for f in AppStore/screenshots/iphone-6.9/*.png; do sips -z 2622 1206 "$f" --out 
 **Icon:**
 
 ```bash
-swiftc -O -parse-as-library AlyveWall/Engine/*.swift Tools/MakeIcon.swift -o /tmp/makeicon
+swiftc -O -parse-as-library Tools/MakeIcon.swift -o /tmp/makeicon
 /tmp/makeicon Tools/logo-a.png AlyveWall/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png
 ```
 

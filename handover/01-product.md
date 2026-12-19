@@ -72,7 +72,7 @@ None of these were requested; they're only ideas (see the roadmap). The user exp
 ## Design direction
 
 - **Dark, glowing, premium.** The brand backdrop has a near-black navy base (`#03051A`), with teal-green glowing at the left, plum lower left, ember red right and orange bottom right, all under a **fine LED dot grid**. This comes from the reference image the user supplied.
-- **Icon:** the user-supplied white **ribbon/folded-paper "A"** centred on that dot-grid backdrop with a soft shadow.
+- **Icon:** the Redhead Games house style shared with **ThinkSync and MeetCost**: a charcoal gradient base, a soft lime glow, dim stacked bars, and a lime (`#D4F596`) card holding the app's symbol in dark ink. For ALYVE WALL the symbol is the ribbon "A" silhouette (changed 19 Dec 2026 at the owner's request; it was previously the white ribbon "A" on the dot-grid backdrop). The splash screen and in-app branding still use the white ribbon "A" and the dot-grid backdrop.
 - **Accent gradient:** violet `#8B5CF6` → pink `#EC4899` → orange `#FA9F3D`. It's used for primary buttons, the selected tile border and the "ALYVE" half of the wordmark.
 - **Premium colour:** gold gradient with a crown symbol.
 - **Wordmark:** "ALYVE" (gradient) + "WALL" (white), SF Rounded heavy, widely letter-spaced.
@@ -104,3 +104,4 @@ None of these were requested; they're only ideas (see the roadmap). The user exp
 | 20 Oct | Splash screen with motion and blur; use the supplied reference as the app background and put the supplied "A" on the icon; make a Mac app; create screenshots and a banner ready for review; "make a build without" (read as: without the test-unlock switch) | Done (see Architecture and Release). Watermark moved to bottom-centre so the Lock Screen camera button doesn't cover it |
 | 21 Oct | "check i have done what i need" | Found that the IAP wasn't in the submission. Resubmitted iOS 1.0 together with the IAP, and macOS 1.0 separately |
 | By 15 Dec | Both versions Ready for Sale, IAP approved | Live |
+| 19 Dec | App icon should match ThinkSync and MeetCost | Icon redrawn in the shared style (lime card, ink ribbon "A"). Ships with the next App Store version |

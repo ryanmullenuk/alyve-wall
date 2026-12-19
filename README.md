@@ -27,7 +27,7 @@ swiftc -O -parse-as-library AlyveWall/Engine/*.swift Tools/EngineHarness.swift -
 This writes a contact sheet of every style, checks that each loop is seamless, and makes a test 4K MP4 and Live Photo.
 
 ```bash
-swiftc -O -parse-as-library AlyveWall/Engine/*.swift Tools/MakeIcon.swift -o /tmp/makeicon && /tmp/makeicon AlyveWall/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png
+swiftc -O -parse-as-library Tools/MakeIcon.swift -o /tmp/makeicon && /tmp/makeicon Tools/logo-a.png AlyveWall/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png
 ```
 This regenerates the app icon.
 

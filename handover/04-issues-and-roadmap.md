@@ -19,6 +19,10 @@
 - **This repository is public.** It contains no secrets, and none should ever be added (API keys, `.p8` files, passwords, review contact phone numbers).
 - **The App Store Connect API key in `~/.appstoreconnect` is shared by all Redhead Games apps.** Losing the Mac means making a new key.
 
+## Pending release
+
+- **New app icon** (19 Dec 2026, matching ThinkSync and MeetCost) is in the repo but not yet on the App Store. It ships with the next version (1.1, build 2).
+
 ## Roadmap ideas (none agreed)
 
 These are suggestions for future sessions, not commitments. Discuss them with the owner before building.
